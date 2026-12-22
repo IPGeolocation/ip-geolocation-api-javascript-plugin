@@ -10,13 +10,13 @@ The Astronomy calculations are much more complex than producing an accurate resu
 
 There are three ways to consume the Astronomy API:
 
-- Using any Location Address (preferrably, city address)
+- Using any Location Address (preferably, city address)
 - Using Geo Coordinates (latitude & longitude)
 - Using any IPv4 or IPv6 address
 
 ## Quick Start Guide
 
-To utilize this SDK, an 'IPGeolocation API key' is required. If you do not have one, [sign up here](https://ipgeolocation.io/signup) to obtain a free API key. For front-end use, it is recommended to use the request origin feature (available only in paid plans) to ensure your API key is not exposed publicly. You can add your request origin (your website domain) by logging into you account.
+To utilize this SDK, an 'IPGeolocation API key' is required. If you do not have one, [sign up here](https://app.ipgeolocation.io/signup) to obtain a free API key. For front-end use, it is recommended to use the request origin feature (available only in paid plans) to ensure your API key is not exposed publicly. You can add your request origin (your website domain) by logging into you account.
 
 ## System Requirements
 

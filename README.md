@@ -20,7 +20,7 @@ This plugin allows developers to integrate and utilize IP geolocation and IP sec
 
 ## Quick Start Guide
 
-To use this plugin, an **IPGeolocation API key** is required. If you do not have one, [sign up here](https://ipgeolocation.io/signup) to obtain a free API key. For front-end use, it is recommended to use the request origin feature (available on paid plans) to ensure your API key is not exposed publicly. You can whitelist your request origin (your website domain) by logging into the [dashboard](https://app.ipgeolocation.io/login).
+To use this plugin, an **IPGeolocation API key** is required. If you do not have one, [sign up here](https://app.ipgeolocation.io/signup) to obtain a free API key. For front-end use, it is recommended to use the request origin feature (available on paid plans) to ensure your API key is not exposed publicly. You can whitelist your request origin (your website domain) by logging into the [dashboard](https://app.ipgeolocation.io/login).
 
 ## System Requirements
 
@@ -222,7 +222,9 @@ On error, the response object will contain:
         "network": {
             "connection_type": "wired",
             "route": "8.8.8.0/24",
-            "is_anycast": true
+            "is_anycast": true,
+            "is_cdn": true,
+            "cdn_provider_name": "Cloudflare"
         },
         "currency": {
             "code": "USD",
@@ -431,7 +433,9 @@ Use the `excludes` option to strip out fields you don't need. You can exclude en
         "network": {
             "connection_type": "wired",
             "route": "8.8.8.0/24",
-            "is_anycast": true
+            "is_anycast": true,
+            "is_cdn": true,
+            "cdn_provider_name": "Cloudflare"
         },
         "asn": {
             "as_number": "AS15169",
@@ -512,19 +516,30 @@ IP security data is available on paid plans and is not included in the response 
             "proxy_provider_names": ["Zyte Proxy"],
             "proxy_confidence_score": 80,
             "proxy_last_seen": "2025-12-12",
+            "proxy_days_seen_30d": 0,
+            "proxy_days_seen_7d": 0,
+            "proxy_provider_count_30d": 0,
             "is_residential_proxy": true,
             "is_vpn": true,
             "vpn_provider_names": ["Nord VPN"],
-            "vpn_confidence_score": 80,
+            "vpn_confidence_score": 70,
             "vpn_last_seen": "2026-01-19",
             "is_relay": false,
             "relay_provider_name": "",
             "is_anonymous": true,
             "is_known_attacker": true,
-            "is_bot": false,
+            "is_bot": true,
+            "bot_confidence_score": 70,
+            "bot_operator_name": "OpenAI",
+            "bot_type": "ai_crawler",
+            "is_known_good_bot": true,
+            "bot_last_seen": "2026-12-18",
             "is_spam": false,
             "is_cloud_provider": true,
-            "cloud_provider_name": "Packethub S.A."
+            "cloud_provider_name": "Clouvider Limited",
+            "is_corporate_gateway": true,
+            "corporate_gateway_type": "secure_web_gateway",
+            "corporate_gateway_provider_name": "Zscaler"
         }
     }
     */
@@ -889,19 +904,30 @@ On error, the response object will contain:
             "proxy_provider_names": ["Zyte Proxy"],
             "proxy_confidence_score": 80,
             "proxy_last_seen": "2025-12-12",
+            "proxy_days_seen_30d": 0,
+            "proxy_days_seen_7d": 0,
+            "proxy_provider_count_30d": 0,
             "is_residential_proxy": true,
             "is_vpn": true,
             "vpn_provider_names": ["Nord VPN"],
-            "vpn_confidence_score": 80,
+            "vpn_confidence_score": 70,
             "vpn_last_seen": "2026-01-19",
             "is_relay": false,
             "relay_provider_name": "",
             "is_anonymous": true,
             "is_known_attacker": true,
-            "is_bot": false,
+            "is_bot": true,
+            "bot_confidence_score": 70,
+            "bot_operator_name": "OpenAI",
+            "bot_type": "ai_crawler",
+            "is_known_good_bot": true,
+            "bot_last_seen": "2026-12-18",
             "is_spam": false,
             "is_cloud_provider": true,
-            "cloud_provider_name": "Packethub S.A."
+            "cloud_provider_name": "Clouvider Limited",
+            "is_corporate_gateway": true,
+            "corporate_gateway_type": "secure_web_gateway",
+            "corporate_gateway_provider_name": "Zscaler"
         }
     }
     */
@@ -968,18 +994,29 @@ Use the `excludes` option to remove fields you don't need from the full `securit
             "proxy_provider_names": ["Zyte Proxy"],
             "proxy_confidence_score": 80,
             "proxy_last_seen": "2025-12-12",
+            "proxy_days_seen_30d": 0,
+            "proxy_days_seen_7d": 0,
+            "proxy_provider_count_30d": 0,
             "is_residential_proxy": true,
             "is_vpn": true,
             "vpn_provider_names": ["Nord VPN"],
-            "vpn_confidence_score": 80,
+            "vpn_confidence_score": 70,
             "vpn_last_seen": "2026-01-19",
             "is_relay": false,
             "relay_provider_name": "",
             "is_anonymous": true,
             "is_known_attacker": true,
-            "is_bot": false,
+            "is_bot": true,
+            "bot_confidence_score": 70,
+            "bot_operator_name": "OpenAI",
+            "bot_type": "ai_crawler",
+            "is_known_good_bot": true,
+            "bot_last_seen": "2026-12-18",
             "is_spam": false,
-            "cloud_provider_name": "Packethub S.A."
+            "cloud_provider_name": "Clouvider Limited",
+            "is_corporate_gateway": true,
+            "corporate_gateway_type": "secure_web_gateway",
+            "corporate_gateway_provider_name": "Zscaler"
         }
     }
     */
@@ -1081,6 +1118,5 @@ IPGeolocation also offers SDKs for server-side integration in multiple languages
 - [PHP SDK](https://ipgeolocation.io/documentation/ip-geolocation-api-php-sdk.html)
 - [TypeScript SDK](https://ipgeolocation.io/documentation/ip-geolocation-api-typescript-sdk.html)
 - [JavaScript SDK](https://ipgeolocation.io/documentation/ip-geolocation-api-javascript-sdk.html)
-- [jQuery SDK](https://ipgeolocation.io/documentation/ip-geolocation-api-jquery-sdk.html)
 
 For more details and additional features, refer to the official [IPGeolocation API documentation](https://ipgeolocation.io/documentation.html).
