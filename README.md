@@ -220,7 +220,7 @@ On error, the response object will contain:
             "languages": ["en-US", "es-US", "haw", "fr"]
         },
         "network": {
-            "connection_type": "wired",
+            "connection_type": "",
             "route": "8.8.8.0/24",
             "is_anycast": true
         },
@@ -429,7 +429,7 @@ Use the `excludes` option to strip out fields you don't need. You can exclude en
             "languages": ["en-US", "es-US", "haw", "fr"]
         },
         "network": {
-            "connection_type": "wired",
+            "connection_type": "",
             "route": "8.8.8.0/24",
             "is_anycast": true
         },
