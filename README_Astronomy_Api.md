@@ -10,7 +10,7 @@ The Astronomy calculations are much more complex than producing an accurate resu
 
 There are three ways to consume the Astronomy API:
 
-- Using any Location Address (preferrably, city address)
+- Using any Location Address (preferably, city address)
 - Using Geo Coordinates (latitude & longitude)
 - Using any IPv4 or IPv6 address
 
