@@ -20,7 +20,7 @@ This plugin allows developers to integrate and utilize IP geolocation and IP sec
 
 ## Quick Start Guide
 
-To use this plugin, an **IPGeolocation API key** is required. If you do not have one, [sign up here](https://ipgeolocation.io/signup) to obtain a free API key. For front-end use, it is recommended to use the request origin feature (available on paid plans) to ensure your API key is not exposed publicly. You can whitelist your request origin (your website domain) by logging into the [dashboard](https://app.ipgeolocation.io/login).
+To use this plugin, an **IPGeolocation API key** is required. If you do not have one, [sign up here](https://app.ipgeolocation.io/signup) to obtain a free API key. For front-end use, it is recommended to use the request origin feature (available on paid plans) to ensure your API key is not exposed publicly. You can whitelist your request origin (your website domain) by logging into the [dashboard](https://app.ipgeolocation.io/login).
 
 ## System Requirements
 
